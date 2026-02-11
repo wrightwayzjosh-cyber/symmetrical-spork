@@ -19,7 +19,7 @@ android {
 
 dependencies {
     // Fixed: Simplified dependencies - removed unused dependencies
-    // as per androidx/media commit bfe5930f
+    // as per androidx/media commit 7cc1056f
     implementation project(':lib-exoplayer')
     implementation 'androidx.annotation:annotation:' + androidxAnnotationVersion
     implementation 'androidx.appcompat:appcompat:' + androidxAppCompatVersion
