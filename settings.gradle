@@ -1,0 +1,9 @@
+rootProject.name = 'symmetrical-spork'
+
+// Core modules
+include ':lib-exoplayer'
+project(':lib-exoplayer').projectDir = new File(rootDir, 'libraries/exoplayer')
+
+// Documentation samples - fixed configuration
+include ':doc-samples'
+project(':doc-samples').projectDir = new File(rootDir, 'docsamples')
